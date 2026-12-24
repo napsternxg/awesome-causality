@@ -70,6 +70,7 @@ These list contain a more focused compilation of algorithms and data related to 
 * [The TETRAD Project - searching for causal explanations of data](https://github.com/cmu-phil/tetrad)
 * [Causal ML: A Python Package for Uplift Modeling and Causal Inference with ML](https://github.com/uber/causalml)
 * [Causality Lab - research code of novel causal discovery algorithms developed at Intel Labs](https://github.com/IntelLabs/causality-lab)
+* [metrodag](https://hdbt.github.io/metrodag/) - Draws causal DAGs as publication figures in a metro-map style, with deterministic layouts and export at journal column widths <img height="16" width="16" color="blue" src="https://unpkg.com/simple-icons@latest/icons/r.svg" />
 
 # Learning resources
 
